@@ -1,14 +1,14 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 36 — partial original client lifecycle integration.
+Development checkpoint: Stage 37 — Original GameCanvas and WorldScreen integration (partial).
 
-- Original source snapshot: 995 files preserved (SHA-256 comparison).
-- Experimental Java ME build: 529 classes; not officially CLDC-preverified.
-- Offline character selection and creation, separate RMS stores, save and reopen, map 0 diagnostic rendering.
-- Original basic attack request opcode 9 connected to local combat engine. Full original response and skill protocol remain pending.
-- Explicit MIDlet launch: 23 checks passed, including persistence after JVM restart and an adjacent-position combat fixture. Protocol regression: 110 checks passed.
-- Direct JAR import still did not pass; full original WorldScreen/GameCanvas, original HUD/inventory, NPC/quest/shop functionality, all-map transitions and Android acceptance remain pending.
+- Fixed literal escaped line endings in the generated JAR manifest. Direct JAR discovery and launch through MicroEmulator's launcher now work without specifying a MIDlet class.
+- Experimental Java ME build: 535 classes; official CLDC preverification still pending.
+- All 995 files in the original source snapshot preserved. A separate GameCanvas overlay enables a controlled local-only loop; the diagnostic subclass retains its own input and authoritative local update logic.
+- Original WorldScreen rendering invoked on map 0, including original HP/MP HUD and controls. Offscreen render captured; original UI actions remain incomplete.
+- Direct-import tests: 21 write/session checks and 12 restart/read checks passed, including basic attack fixture and RMS persistence. Protocol regression: 110 checks passed.
+- Android J2ME Loader acceptance, original inventory, skill response packets, NPC/shop/quest, loot, map transitions and full original controller lifecycle remain pending.
 
-This public repository contains project status only. Original game source, assets and binary builds are not published here. This is not a production release.
+Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
 
 Target release: `TOAN_HSO_OFFLINE_V1.0.jar`.
