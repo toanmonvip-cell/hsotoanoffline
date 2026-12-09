@@ -1,13 +1,14 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 34 — Original Client Rendering Diagnostic.
+Development checkpoint: Stage 35 — Original Player and World Interaction Diagnostic.
 
-- Preserved the original client source snapshot (995 files).
-- Experimental CLDC API compilation and legacy classfile conversion: 516 classes. Not officially preverified.
-- Original map 0 terrain and decoration renderer: seven desktop emulator checks passed when launching the MIDlet by explicit class name.
-- Previous protocol/bootstrap suites: 27 and 83 checks passed again.
-- Direct JAR import remains unverified (the desktop launcher did not load the MIDlet in the import test). Android acceptance, original character animation, controls, HUD, combat and complete world integration remain pending.
+- Original source snapshot: all 995 files preserved (SHA-256 comparison).
+- Experimental legacy Java ME build: 522 classes, not officially CLDC-preverified.
+- Map 0 original Player, NPC and monster rendering; original idle/walk animation step and basic attack pose, local movement protocol, diagnostic touch controls and vitals.
+- Explicit MIDlet launch in MicroEmulator: 22 checks passed, including an independent offscreen render and a combat fixture. Direct framebuffer-change and direct JAR-import attempts did not pass.
+- Protocol and bootstrap regression: 110 checks passed.
+- Full original WorldScreen/GameCanvas lifecycle, original inventory and skill protocol, persistence, all-map integration and Android acceptance remain pending. The diagnostic uses a memory-only profile and is not a production game.
 
-This public repository contains project status only. No original game source, assets or binary builds are published here. No official playable release is available yet.
+This public repository contains project status only. Original game source, assets and binary builds are not published here.
 
-Target: `TOAN_HSO_OFFLINE_V1.0.jar`.
+Target release: `TOAN_HSO_OFFLINE_V1.0.jar`.
