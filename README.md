@@ -1,15 +1,16 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 42 — Original interface integration diagnostic.
+Development checkpoint: Stage 43 — Original inventory grid integration diagnostic.
 
-- Preserved all 995 original Client snapshot files. Retained 91 map resources and 192 directed portal links; two representative portal routes retested, full map-render suite not rerun in this stage.
-- Connected original GameMenu renderer to inventory listing, nearby NPC menus and potion shop via local callbacks and pagination. Original inventory grid and complete NPC interface remain pending; some screens use LCDUI.
-- Verified menu rendering, nearby NPC touch, quest acceptance, potion purchase, loot pickup, direct JAR import and RMS recovery using MicroEmulator.
-- Auto soak: 30 seconds with checks every five seconds, sustained attacks, manual cancellation and representative winter portal routing; not long-term acceptance.
-- Experimental legacy Java ME conversion: 555 classes. Final checks: 50 UI/gameplay, 15 restart, 110 protocol, 39 automation, 22 portal; total 236 PASS.
-- Individual skill effects, original monster/boss AI, companion sprites, fashion, official CLDC preverification and Android acceptance remain pending.
+- Original Client snapshot: 995/995 files preserved by SHA-256 comparison with Stage 42.
+- Reused original ShopTab grid renderer through a local adapter: 24 bag slots, five supported equipment slots, original source-derived icons when available, and GameMenu actions for wearing/removing items. Original CharacterInventoryTab and equipped appearance integration remain incomplete.
+- Tested sword purchase, equip, unequip, item return, NPC quest and potion purchase, JAR import and RMS recovery on MicroEmulator.
+- All 91 maps opened and rendered; two representative portal routes passed. Auto ran continuously for 60 seconds (60,017 ms), with attack activity, manual cancellation and a representative winter route.
+- Final test counts: 60 UI/gameplay, 15 restart, 110 protocol, 650 map, 22 portal, 51 auto; total 908 PASS. Initial protocol harness compilation failure corrected by excluding an emulator-only test.
+- Experimental Java ME conversion: 558 classes, version 45.3. Official CLDC preverification, Android acceptance and FPS measurement remain pending.
+- Skill-specific effects, full original NPC features, original monster/boss AI, animated pets/mounts and fashion remain pending.
 - Unlimited gold/gems and default EXP x999999999 retained.
 
-Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
+Public repository: project status only. Original game source, assets and binary builds are not published here. Not a production release.
 
 Target release: `TOAN_HSO_OFFLINE_V1.0.jar`.
