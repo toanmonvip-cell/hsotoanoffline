@@ -1,13 +1,13 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 39 — Original world expansion.
+Development checkpoint: Stage 40 — Original world completion diagnostic.
 
-- Original client snapshot: 995 files preserved by SHA-256 comparison with Stage 38.
-- Experimental Java ME class conversion: 545 classes; official CLDC preverification remains pending.
-- Enabled 79 runtime maps with source-derived terrain, decoration, NPC and monster assets. All 79 maps opened and rendered in MicroEmulator through the local map-switch method, with 566 checks passed.
-- Gameplay regression: 42 checks passed; fresh-JVM persistence: 15 checks passed; protocol regression: 110 checks passed.
-- Fast travel expanded to 79 maps; nearby portal menu added but not independently gameplay-tested. Twelve source maps, original inventory/NPC menu, automatic portal traversal, skill-specific effects, Android acceptance and FPS measurement remain pending.
+- Preserved all 995 original Client snapshot files by SHA-256 comparison with Stage 39. Experimental Java ME conversion: 545 classes; official CLDC preverification pending.
+- Enabled all 91 audited source maps, with 12 new maps, 533 decorations, 42 NPC records and 341 additional monster spawn records. Two out-of-bounds source monsters omitted; two source NPCs intentionally lack sprites. Earlier omissions remain.
+- Added 28 source-derived directed portal links (192 total, including earlier synthetic bridges). Automatic walking portal entry tested on two representative routes; ambiguous portals remain manual. One endpoint relocated to a reachable component.
+- Final checks: map opening/render 650 PASS, automatic portal entry 22 PASS, gameplay 42 PASS, new-JVM persistence 15 PASS, protocol 110 PASS. The first map test failed at a zero-frame invisible NPC; corrected in final run.
+- Original menu/inventory, individual skill effects, boss AI, auto training, pets/mounts/fashion, Android acceptance and FPS measurement remain pending.
 
-Public repository: project status only. No original game source, assets or binaries published here. This is not a production release.
+Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
 
 Target release: `TOAN_HSO_OFFLINE_V1.0.jar`.
