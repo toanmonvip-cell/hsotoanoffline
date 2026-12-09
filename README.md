@@ -1,13 +1,13 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 38 — partial original gameplay and world integration.
+Development checkpoint: Stage 39 — Original world expansion.
 
-- Original snapshot: 995 files preserved; experimental legacy build: 543 classes, not officially CLDC-preverified.
-- Original WorldScreen rendering retained. Original MENU touch opens local LCDUI inventory, NPC, quest, skill and travel actions. Large diagnostic HUD overlay removed.
-- Reused inventory, loot and quest modules. Tested nearby loot pickup, mother quest acceptance, Khu potion purchase, and offline fast travel map 0–1–0.
-- Direct-import write suite: 42 checks passed; restart/read suite: 15 checks passed; protocol regression: 110 checks passed. One launcher paint-thread exception occurred during the final write run, although the checks completed successfully.
-- Original inventory/menu, skill-specific animation and response packets, original portals, all remaining maps, official CLDC verification and Android acceptance remain pending.
+- Original client snapshot: 995 files preserved by SHA-256 comparison with Stage 38.
+- Experimental Java ME class conversion: 545 classes; official CLDC preverification remains pending.
+- Enabled 79 runtime maps with source-derived terrain, decoration, NPC and monster assets. All 79 maps opened and rendered in MicroEmulator through the local map-switch method, with 566 checks passed.
+- Gameplay regression: 42 checks passed; fresh-JVM persistence: 15 checks passed; protocol regression: 110 checks passed.
+- Fast travel expanded to 79 maps; nearby portal menu added but not independently gameplay-tested. Twelve source maps, original inventory/NPC menu, automatic portal traversal, skill-specific effects, Android acceptance and FPS measurement remain pending.
 
-Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
+Public repository: project status only. No original game source, assets or binaries published here. This is not a production release.
 
 Target release: `TOAN_HSO_OFFLINE_V1.0.jar`.
