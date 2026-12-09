@@ -1,12 +1,14 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 40 — Original world completion diagnostic.
+Development checkpoint: Stage 41 — Original combat and automation integration diagnostic.
 
-- Preserved all 995 original Client snapshot files by SHA-256 comparison with Stage 39. Experimental Java ME conversion: 545 classes; official CLDC preverification pending.
-- Enabled all 91 audited source maps, with 12 new maps, 533 decorations, 42 NPC records and 341 additional monster spawn records. Two out-of-bounds source monsters omitted; two source NPCs intentionally lack sprites. Earlier omissions remain.
-- Added 28 source-derived directed portal links (192 total, including earlier synthetic bridges). Automatic walking portal entry tested on two representative routes; ambiguous portals remain manual. One endpoint relocated to a reachable component.
-- Final checks: map opening/render 650 PASS, automatic portal entry 22 PASS, gameplay 42 PASS, new-JVM persistence 15 PASS, protocol 110 PASS. The first map test failed at a zero-frame invisible NPC; corrected in final run.
-- Original menu/inventory, individual skill effects, boss AI, auto training, pets/mounts/fashion, Android acceptance and FPS measurement remain pending.
+- All 995 original Client snapshot files preserved; 91 runtime maps and 192 directed portal links retained.
+- Reused offline AutoEngine for farming, skill selection, loot quality filtering, potion use and revival. Added local-map and level-based travel modes with 57 training bands; manual input cancels auto. Representative auto portal route tested, not all routes or sustained farming.
+- Connected owl and three mount choices to per-character RMS and existing prototype combat/movement bonuses. No companion sprites or fashion restoration yet.
+- Fixed movement state reset and redundant local repaint calls; combat cadence uses elapsed 200ms. No FPS measurement.
+- Experimental Java ME conversion: 548 classes; official CLDC preverification pending.
+- Final tests: 650 map render, 22 portal, 42 gameplay, 15 restart, 110 protocol, 24 automation and companion menu, 9 companion restart checks: 872 PASS. Initial concurrent emulator runs failed startup assertions; independent retries passed.
+- Original inventory/NPC UI, skill-specific effects, original boss AI, companion animations, fashion, and Android acceptance remain pending.
 
 Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
 
