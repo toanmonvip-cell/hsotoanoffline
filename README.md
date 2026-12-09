@@ -1,13 +1,12 @@
 # TOAN HSO OFFLINE
 
-Development checkpoint: Stage 37 — Original GameCanvas and WorldScreen integration (partial).
+Development checkpoint: Stage 38 — partial original gameplay and world integration.
 
-- Fixed literal escaped line endings in the generated JAR manifest. Direct JAR discovery and launch through MicroEmulator's launcher now work without specifying a MIDlet class.
-- Experimental Java ME build: 535 classes; official CLDC preverification still pending.
-- All 995 files in the original source snapshot preserved. A separate GameCanvas overlay enables a controlled local-only loop; the diagnostic subclass retains its own input and authoritative local update logic.
-- Original WorldScreen rendering invoked on map 0, including original HP/MP HUD and controls. Offscreen render captured; original UI actions remain incomplete.
-- Direct-import tests: 21 write/session checks and 12 restart/read checks passed, including basic attack fixture and RMS persistence. Protocol regression: 110 checks passed.
-- Android J2ME Loader acceptance, original inventory, skill response packets, NPC/shop/quest, loot, map transitions and full original controller lifecycle remain pending.
+- Original snapshot: 995 files preserved; experimental legacy build: 543 classes, not officially CLDC-preverified.
+- Original WorldScreen rendering retained. Original MENU touch opens local LCDUI inventory, NPC, quest, skill and travel actions. Large diagnostic HUD overlay removed.
+- Reused inventory, loot and quest modules. Tested nearby loot pickup, mother quest acceptance, Khu potion purchase, and offline fast travel map 0–1–0.
+- Direct-import write suite: 42 checks passed; restart/read suite: 15 checks passed; protocol regression: 110 checks passed. One launcher paint-thread exception occurred during the final write run, although the checks completed successfully.
+- Original inventory/menu, skill-specific animation and response packets, original portals, all remaining maps, official CLDC verification and Android acceptance remain pending.
 
 Public repository: project status only. No original game source, assets or binaries published here. Not a production release.
 
